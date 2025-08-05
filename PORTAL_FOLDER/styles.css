@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(-45deg, #7F7FD5, #86A8E7, #91EAE4);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+h2{
+    color: #7F7FD5;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.login-container, .dashboard-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.login-container:hover, .dashboard-container:hover {
+    transform: scale(1.02);
+}
+
+input, select, button {
+    margin: 10px 0;
+    padding: 12px;
+    width: 90%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #7F7FD5;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #86A8E7;
+}
+
+.menu {
+    list-style-type: none;
+    padding: 0;
+    
+}
+
+.menu li {
+    margin: 12px 0;
+}
+
+li{
+      background-color: #f0f0f0;
+      padding: 5px;
+      
+}
+.menu a {
+    text-decoration: none;
+    color: #7F7FD5; 
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+}
+
+.warning-message {
+    color: #E67E22;
+    font-weight: bold;
+}
+
+.warning-message {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px;
+    border-left: 5px solid #ffc107;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+
